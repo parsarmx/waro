@@ -1,0 +1,2 @@
+from src.api.url_patterns_v0.openapi import openapi_urlpatterns
+from src.api.url_patterns_v0.authentication import authentication_urlpatterns

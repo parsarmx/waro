@@ -181,8 +181,6 @@ DJANGO_APPS = (
     "django.contrib.staticfiles",
     "src.api",
     "src.apps.authentication",
-    "src.apps.website",
-    "src.apps.wallet",
 )
 
 THIRD_PARTY_APPS = ("rest_framework",)
@@ -251,10 +249,3 @@ OTP_CODE_LENGTH = int(get_env("OTP_CODE_LENGTH"))
 OTP_TTL = int(get_env("OTP_TTL"))
 FORGET_PASSWORD_PREFIX = get_env("FORGET_PASSWORD_PREFIX", default="forget_password:")
 # END OTP CONFIGURATION
-
-########## NATS CONFIGURATION
-SMS_SUBJECT = get_env("SMS_SUBJECT", default="winkie.send_sms")
-SMS_STREAM = get_env("SMS_STREAM", default="WINKIE")
-NATS_CLUSTER_ID = get_env("NATS_CLUSTER_ID")
-NATS_URL = get_env("NATS_URL")
-########## END NATS CONFIGURATION

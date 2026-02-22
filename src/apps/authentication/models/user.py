@@ -65,7 +65,6 @@ class User(AbstractUser):
     def save(self, *args, **kwargs):
         if self.password is None or self.password == "":
             self.set_unusable_password()
-        self.full_clean()
         super(User, self).save(*args, **kwargs)
 
     class Meta:

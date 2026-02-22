@@ -7,7 +7,7 @@ class UserManager(BaseUserManager):
 
     def _create_user(self, phone_number, password, **extra_fields):
         """
-        Create and save a user with the given username, and password.
+        Create and save a user with the given phonenumber, and password.
         """
         if not phone_number:
             raise ValueError("The given phone_number must be set")
@@ -21,6 +21,7 @@ class UserManager(BaseUserManager):
         extra_fields.setdefault("is_superuser", False)
         if phone_number is None:
             raise ValueError("User must have phone_number")
+        
         return self._create_user(phone_number, password, **extra_fields)
 
     def create_superuser(self, phone_number, password=None, **extra_fields):

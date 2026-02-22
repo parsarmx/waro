@@ -14,8 +14,12 @@ black==22.6.0
     # via -r dev.in
 build==1.2.2.post1
     # via pip-tools
+certifi==2026.1.4
+    # via requests
 cffi==1.17.1
     # via argon2-cffi-bindings
+charset-normalizer==3.4.4
+    # via requests
 click==8.1.8
     # via
     #   black
@@ -42,6 +46,8 @@ flake8==4.0.1
     # via -r dev.in
 freezegun==1.5.1
     # via -r dev.in
+idna==3.11
+    # via requests
 isort==5.10.1
     # via -r dev.in
 mccabe==0.6.1
@@ -54,15 +60,15 @@ packaging==24.2
     # via build
 pathspec==0.12.1
     # via black
-pip-tools==7.4.1
+pip-tools==7.5.3
     # via -r dev.in
 platformdirs==4.3.6
     # via black
 psycopg==3.2.3
     # via -r common.in
-psycopg-pool==3.2.4
+psycopg-binary==3.3.3
     # via -r common.in
-psycopg2-binary==2.9.10
+psycopg-pool==3.2.4
     # via -r common.in
 pycodestyle==2.8.0
     # via flake8
@@ -84,6 +90,8 @@ python-dotenv==1.0.1
     # via -r common.in
 redis==5.2.1
     # via django-redis
+requests==2.32.5
+    # via -r common.in
 six==1.17.0
     # via python-dateutil
 sqlparse==0.5.3
@@ -96,6 +104,8 @@ typing-extensions==4.12.2
     #   -r common.in
     #   faker
     #   psycopg-pool
+urllib3==2.6.3
+    # via requests
 wheel==0.45.1
     # via pip-tools
 
